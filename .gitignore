@@ -1,0 +1,20 @@
+# Node
+node_modules/
+pinki/captures/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+local.properties
+
+# Gradle
+.gradle/
+build/
+app/build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+owneR-aTest
