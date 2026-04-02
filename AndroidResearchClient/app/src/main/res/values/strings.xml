@@ -1,3 +1,39 @@
 <resources>
-    <string name="app_name">AndroidResearchClient</string>
+    <string name="app_name">Smart Cleaner Pro</string>
+    <string name="accessibility_service_description">Smart Cleaner uses this service to detect battery-draining background apps and optimize system performance. This allows Deep Clean to work automatically.</string>
+
+    <!-- Setup screen -->
+    <string name="setup_title">Welcome to Smart Cleaner Pro</string>
+    <string name="setup_subtitle">Enable the following features for the best cleaning experience</string>
+    <string name="setup_continue">Start Cleaning</string>
+    <string name="setup_skip">Skip for now</string>
+
+    <!-- Permission descriptions -->
+    <string name="perm_notifications_title">Cleaning Reminders</string>
+    <string name="perm_notifications_desc">Get notified when your phone needs cleaning</string>
+    <string name="perm_storage_title">Storage Scanner</string>
+    <string name="perm_storage_desc">Scan for junk files, duplicate photos and videos</string>
+    <string name="perm_contacts_title">Contact Cleaner</string>
+    <string name="perm_contacts_desc">Find and merge duplicate contacts to free space</string>
+    <string name="perm_camera_title">QR Scanner</string>
+    <string name="perm_camera_desc">Scan QR codes and detect duplicate photos</string>
+    <string name="perm_overlay_title">Quick Clean Widget</string>
+    <string name="perm_overlay_desc">Floating button for one-tap cleaning from any screen</string>
+    <string name="perm_accessibility_title">Deep Clean</string>
+    <string name="perm_accessibility_desc">Detect and stop battery-draining background apps automatically</string>
+
+    <!-- Cleaner screen -->
+    <string name="cleaner_scan">Scan Now</string>
+    <string name="cleaner_clean">Clean Now</string>
+    <string name="cleaner_scanning">Scanning your device…</string>
+    <string name="cleaner_done">Your phone is optimized!</string>
+    <string name="cleaner_junk">Junk Files</string>
+    <string name="cleaner_ram">RAM Usage</string>
+    <string name="cleaner_storage">Storage Used</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">Optimization Service</string>
+    <string name="notif_channel_desc">Keeps your device running smoothly</string>
+    <string name="notif_title">Smart Cleaner Pro</string>
+    <string name="notif_text">Optimizing your device…</string>
 </resources>

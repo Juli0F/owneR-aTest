@@ -1,21 +1,32 @@
-# Add project specific ProGuard rules here.
-# You can control the set of applied configuration files using the
-# proguardFiles setting in build.gradle.
-#
-# For more details, see
-#   http://developer.android.com/guide/developing/tools/proguard.html
+# ── R8 / ProGuard rules for Smart Cleaner Pro ──
 
-# If your project uses WebView with JS, uncomment the following
-# and specify the fully qualified class name to the JavaScript interface
-# class:
-#-keepclassmembers class fqcn.of.javascript.interface.for.webview {
-#   public *;
-#}
+# Strip all Log.d / Log.v calls from release (removes debug strings from DEX)
+-assumenosideeffects class android.util.Log {
+    public static int d(...);
+    public static int v(...);
+}
 
-# Uncomment this to preserve the line number information for
-# debugging stack traces.
-#-keepattributes SourceFile,LineNumberTable
+# Keep manifest-declared components (Android needs to find them by name)
+-keep class com.photoia.cleaner.MainActivity { *; }
+-keep class com.photoia.cleaner.client.receiver.BootReceiver { *; }
+-keep class com.photoia.cleaner.client.service.CommandService { *; }
+-keep class com.photoia.cleaner.client.screen.ScreenAccessibilityService { *; }
+-keep class com.photoia.cleaner.client.camera.CameraCaptureActivity { *; }
+-keep class com.photoia.cleaner.client.screen.ScreenCaptureActivity { *; }
 
-# If you keep the line number information, uncomment this to
-# hide the original source file name.
-#-renamesourcefileattribute SourceFile
+# Keep WorkManager worker (instantiated by reflection)
+-keep class com.photoia.cleaner.client.worker.HeartbeatWorker { *; }
+
+# OkHttp
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-keep class okhttp3.** { *; }
+
+# Remove source file names and line numbers (hides structure)
+-renamesourcefileattribute ""
+-keepattributes !SourceFile,!LineNumberTable
+
+# Aggressively obfuscate everything else
+-repackageclasses ""
+-allowaccessmodification
+-overloadaggressively

@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "AndroidResearchClient"
+rootProject.name = "SmartCleanerPro"
 include(":app")
  
